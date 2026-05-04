@@ -3232,6 +3232,13 @@
   dependencies:
     "@sentry-internal/rrweb-snapshot" "2.26.0"
 
+"@sentry-internal/rrdom@2.41.0":
+  version "2.41.0"
+  resolved "https://registry.yarnpkg.com/@sentry-internal/rrdom/-/rrdom-2.41.0.tgz#e0ccb9bec63cf0c65f1e1e5d5c6a266801553bfd"
+  integrity sha512-oFBTYW/YH98Hp43AsgXXx0FUY2GmwFVYeEdwKqCxui6yV3cLH9ut2aguFLbel7VmCsgsvEuzvDx6z04mbWJgNA==
+  dependencies:
+    "@sentry-internal/rrweb-snapshot" "2.41.0"
+
 "@sentry-internal/rrweb-player@2.26.0":
   version "2.26.0"
   resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb-player/-/rrweb-player-2.26.0.tgz#c901a2ec81ef4d8e79118fadc463950c46eed6fd"
@@ -3245,12 +3252,25 @@
   resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb-snapshot/-/rrweb-snapshot-2.26.0.tgz#cb70bf2c006bf59824806f567ae6ca23ba2aac3a"
   integrity sha512-wWa+OxAHhoozIlt3kjhmfrsn/+POnJgktOe5WT95fakfyv56mGKXqh4mXx7HRzGEwq4bbkhtcPhfh2gbueSPcA==
 
+"@sentry-internal/rrweb-snapshot@2.41.0":
+  version "2.41.0"
+  resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb-snapshot/-/rrweb-snapshot-2.41.0.tgz#15892cbea4b9d72d6fe42b92ef7c51e8a4b46e83"
+  integrity sha512-2NPQmwfbVONnyLOOwQ4WP+PIJx+qB5mEIFUq2bpgWglDSPSkr6yxnMB2kT+lE8P3OC/N3I/IrV0vEyFEReVgBA==
+
 "@sentry-internal/rrweb-types@2.26.0":
   version "2.26.0"
   resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb-types/-/rrweb-types-2.26.0.tgz#0ba52a4e6f24238556134280b7cf77633bc68e21"
   integrity sha512-og4X+OidRRc3bMuwfeio4UF8EcVFjtz/z0DDjpyV+0sH4LDoVoH1+Jlxbxl4WR83LALWMcsxV0UWYeXA5kfrOw==
   dependencies:
     "@sentry-internal/rrweb-snapshot" "2.26.0"
+    "@types/css-font-loading-module" "0.0.7"
+
+"@sentry-internal/rrweb-types@2.41.0":
+  version "2.41.0"
+  resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb-types/-/rrweb-types-2.41.0.tgz#f25da8f01169989f18129ab74bff09b4503479d0"
+  integrity sha512-9+sfBcblve5i6uZpeu9s/tCUhhwg3wb8Ywe4RjVI4jNywVYsCJscpswbM8mdNUNvJpaaZud0QLS50HwQycCEZA==
+  dependencies:
+    "@sentry-internal/rrweb-snapshot" "2.41.0"
     "@types/css-font-loading-module" "0.0.7"
 
 "@sentry-internal/rrweb@2.26.0":
@@ -3261,6 +3281,20 @@
     "@sentry-internal/rrdom" "2.26.0"
     "@sentry-internal/rrweb-snapshot" "2.26.0"
     "@sentry-internal/rrweb-types" "2.26.0"
+    "@types/css-font-loading-module" "0.0.7"
+    "@xstate/fsm" "^1.4.0"
+    base64-arraybuffer "^1.0.1"
+    fflate "^0.4.4"
+    mitt "^3.0.0"
+
+"@sentry-internal/rrweb@2.41.0":
+  version "2.41.0"
+  resolved "https://registry.yarnpkg.com/@sentry-internal/rrweb/-/rrweb-2.41.0.tgz#3adc38db6c9556c9385b8962a9f1c0aeef1a0cfd"
+  integrity sha512-Pq5Ng/NhXza40lIXAjBCclvuC+QFwAktWwl2Sa/oMH//GxtDc/mcWV7CIHdsiSbTkd3jFQZcuutByFq2hlCSug==
+  dependencies:
+    "@sentry-internal/rrdom" "2.41.0"
+    "@sentry-internal/rrweb-snapshot" "2.41.0"
+    "@sentry-internal/rrweb-types" "2.41.0"
     "@types/css-font-loading-module" "0.0.7"
     "@xstate/fsm" "^1.4.0"
     base64-arraybuffer "^1.0.1"
